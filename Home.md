@@ -1,10 +1,10 @@
 Welcome to the Emerybeans wiki!
 
 Goals:
-Login
-View uploaded images
-Upload images
+* Login
+* View uploaded images
+* Upload images
 
 
 Current goal:
-Fix image viewing popup
+* Fix image viewing popup
